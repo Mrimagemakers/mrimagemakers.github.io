@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.pengamepublishing.worldofcoasters",
-    "sha256_cert_fingerprints": ["C7:36:07:7F:52:78:A7:D2:C8:9F:FB:93:EB:D9:B5:72:18:EE:78:3D:CC:FF:6C:75:B5:72:B4:AD:F5:D7:2D:C0"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pengamepublishing.worldofcoasters",
+      "sha256_cert_fingerprints": [
+        "C7:36:07:7F:52:78:A7:D2:C8:9F:FB:93:EB:D9:B5:72:18:EE:78:3D:CC:FF:6C:75:B5:72:B4:AD:F5:D7:2D:C0"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pengamepublishing.queenoftheseas",
+      "sha256_cert_fingerprints": [
+        "D8:AF:BC:FF:04:6E:5E:2A:C7:FF:4F:D0:EB:AE:BB:9E:58:24:35:81:72:BE:94:D1:12:1D:43:B5:99:66:A7:3E"
+      ]
+    }
   }
-}]
+]
