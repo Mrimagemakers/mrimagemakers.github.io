@@ -59,5 +59,17 @@
         "13:B7:C7:70:8A:C2:5E:C7:41:36:A6:99:9F:D5:3F:3E:78:77:52:48:35:99:E8:53:7B:57:91:A8:7A:C7:B5:3E"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pengamepublishing.firstflight",
+      "sha256_cert_fingerprints": [
+        "9F:6A:57:F3:A3:CC:E0:33:36:AD:45:9A:39:A5:AF:52:DE:A8:4A:4A:2A:3E:16:22:DF:44:51:DA:DB:10:58:36"
+      ]
+    }
   }
 ]
